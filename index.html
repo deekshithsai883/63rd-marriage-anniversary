@@ -1,0 +1,1672 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>శ్రీ వెంకటసుబ్బారావు గారు ❤️ శ్రీమతి దుర్గమ్మ గారు — 63వ వివాహ వార్షికోత్సవం</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Telugu:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root {
+  --maroon: #7A1F1F;
+  --gold: #D4AF37;
+  --gold-light: #F0D060;
+  --beige: #F6E7C1;
+  --beige-dark: #EDD9A3;
+  --green: #355E3B;
+  --brown: #4B2E2E;
+  --brown-light: #7A5C3C;
+  --cream: #FDF6E3;
+  --shadow-gold: rgba(212,175,55,0.3);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--beige);
+  color: var(--brown);
+  font-family: 'Cormorant Garamond', serif;
+  overflow-x: hidden;
+}
+
+/* ─── OVERLAY INTRO ─── */
+#intro-overlay {
+  position: fixed; inset:0; z-index:9999;
+  background: #1a0a0a;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  overflow:hidden;
+  transition: opacity 1.2s ease;
+}
+
+.petal {
+  position:absolute;
+  width:12px; height:18px;
+  border-radius:50% 50% 50% 0;
+  opacity:0;
+  animation: petalFall linear infinite;
+}
+@keyframes petalFall {
+  0%   { transform: translateY(-60px) rotate(0deg); opacity:0.8; }
+  100% { transform: translateY(110vh) rotate(360deg); opacity:0; }
+}
+
+.deepam {
+  font-size:5rem;
+  animation: glowLamp 2s ease-in-out infinite alternate;
+  margin-bottom:1rem;
+}
+@keyframes glowLamp {
+  from { filter: drop-shadow(0 0 10px #D4AF37) drop-shadow(0 0 20px #ff9900); }
+  to   { filter: drop-shadow(0 0 30px #ffcc00) drop-shadow(0 0 60px #ff6600); }
+}
+
+.intro-sri {
+  font-family:'Noto Serif Telugu', serif;
+  color: var(--gold);
+  font-size:2.5rem;
+  opacity:0;
+  animation: fadeUp 1s 0.5s forwards;
+}
+.intro-telugu {
+  font-family:'Noto Serif Telugu', serif;
+  color: var(--beige);
+  font-size:1.2rem;
+  text-align:center;
+  line-height:2;
+  margin:1.5rem 1rem;
+  opacity:0;
+  animation: fadeUp 1s 1.5s forwards;
+}
+.intro-names {
+  color:#fff;
+  font-size:1.8rem;
+  font-weight:600;
+  text-align:center;
+  letter-spacing:0.05em;
+  opacity:0;
+  animation: fadeUp 1s 2.5s forwards;
+}
+.intro-names .heart { color:#e05; font-size:1.5rem; }
+.intro-date {
+  color: var(--gold);
+  font-size:1rem;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  margin-top:0.5rem;
+  opacity:0;
+  animation: fadeUp 1s 3s forwards;
+}
+.intro-btn {
+  margin-top:2.5rem;
+  padding:0.9rem 2.5rem;
+  background: var(--maroon);
+  color: var(--gold);
+  border:2px solid var(--gold);
+  font-family:'Cormorant Garamond', serif;
+  font-size:1.1rem;
+  letter-spacing:0.1em;
+  cursor:pointer;
+  border-radius:2px;
+  opacity:0;
+  animation: fadeUp 1s 3.8s forwards;
+  transition: background 0.3s, color 0.3s;
+}
+.intro-btn:hover { background:var(--gold); color:var(--maroon); }
+
+/* HERO SIDE PHOTOS */
+.intro-photo {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 260px;
+  height: 340px;
+  object-fit: cover;
+  border: 4px solid var(--gold);
+  box-shadow:
+    0 0 0 8px rgba(122,31,31,0.7),
+    0 12px 40px rgba(0,0,0,0.5);
+  border-radius: 8px;
+  z-index: 1;
+}
+.intro-photo-left {
+  position: absolute;
+  left: 3rem;
+  top: 50%;
+  transform: translateY(-50%) rotate(-4deg);
+  width: 240px;
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+  z-index: 1;
+}
+
+/* RIGHT IMAGE */
+.intro-photo-right {
+  position: absolute;
+  right: 3rem;
+  top: 50%;
+    transform: translateY(-50%) rotate(4deg);
+
+  width: 240px;
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+  z-index: 1;
+}
+
+
+@media (max-width: 1200px) {
+  .intro-photo {
+    width: 220px;
+    height: 290px;
+  }
+}
+
+@media (max-width: 900px) {
+  .intro-photo {
+    display: none;
+  }
+}
+
+@keyframes fadeUp {
+  from { opacity:0; transform:translateY(20px); }
+  to   { opacity:1; transform:translateY(0); }
+}
+
+/* ─── MUSIC PLAYER ─── */
+#music-player {
+  position:fixed; bottom:1.5rem; right:1.5rem; z-index:1000;
+  background: var(--maroon);
+  border:1px solid var(--gold);
+  border-radius:4px;
+  padding:0.6rem 1rem;
+  display:flex; align-items:center; gap:0.7rem;
+  box-shadow:0 4px 20px rgba(0,0,0,0.4);
+  min-width:220px;
+}
+#music-player .track-name {
+  font-size:0.7rem; color:var(--gold-light);
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+  max-width:120px; flex:1;
+}
+.music-btn {
+  background:none; border:none; cursor:pointer;
+  color:var(--gold); font-size:1.1rem; padding:0.2rem;
+  transition:color 0.2s;
+}
+.music-btn:hover { color:#fff; }
+#volume-slider {
+  -webkit-appearance:none;
+  width:60px; height:3px;
+  background:var(--gold-light);
+  border-radius:2px; outline:none;
+}
+
+/* ─── NAV ─── */
+#main-nav {
+  position:fixed; top:0; left:0; right:0; z-index:100;
+  background: rgba(26,8,8,0.93);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--gold);
+  padding:0.6rem 2rem;
+  display:flex; align-items:center; justify-content:space-between;
+  transform:translateY(-100%);
+  transition:transform 0.5s ease;
+}
+#main-nav.visible { transform:translateY(0); }
+.nav-brand {
+  font-family:'Noto Serif Telugu', serif;
+  color:var(--gold); font-size:0.9rem;
+}
+.nav-links { display:flex; gap:1.5rem; list-style:none; }
+.nav-links a {
+  color:var(--beige); font-size:0.8rem; text-decoration:none;
+  letter-spacing:0.08em; text-transform:uppercase;
+  transition:color 0.2s;
+}
+.nav-links a:hover { color:var(--gold); }
+
+/* ─── GENERAL SECTION STYLING ─── */
+.section-divider {
+  height:2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin:0 10%;
+}
+
+.section-title {
+  text-align:center;
+  font-size:2rem;
+  color:var(--maroon);
+  font-weight:600;
+  margin-bottom:0.5rem;
+}
+.section-title-te {
+  text-align:center;
+  font-family:'Noto Serif Telugu', serif;
+  color:var(--brown-light);
+  font-size:1.1rem;
+  margin-bottom:2.5rem;
+}
+.section-ornament {
+  text-align:center;
+  color:var(--gold);
+  font-size:1.5rem;
+  margin-bottom:0.5rem;
+}
+
+/* ─── SECTION 1: SACRED INVITATION ─── */
+#section-invitation {
+  padding:6rem 2rem 4rem;
+  background: linear-gradient(180deg, var(--cream) 0%, var(--beige) 100%);
+  position:relative;
+}
+.invitation-caption {
+  text-align:center;
+  font-style:italic;
+  color:var(--brown-light);
+  font-size:1.1rem;
+  margin-bottom:3rem;
+}
+.museum-frame-grid {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  gap:2.5rem;
+  max-width:1100px;
+  margin:0 auto;
+}
+.museum-frame {
+  background: var(--cream);
+  border:3px solid var(--gold);
+  padding:1.5rem;
+  box-shadow: 0 0 0 6px var(--maroon), 0 8px 40px rgba(0,0,0,0.3);
+  position:relative;
+  cursor:zoom-in;
+  transition:transform 0.3s;
+  overflow:hidden;
+}
+.museum-frame::before {
+  content:'';
+  position:absolute;
+  inset:8px;
+  border:1px solid var(--gold);
+  pointer-events:none;
+  opacity:0.4;
+}
+.museum-frame:hover { transform:scale(1.02); }
+.museum-frame img {
+  width:100%; display:block;
+  filter:sepia(15%) contrast(1.05);
+}
+.museum-frame .frame-label {
+  text-align:center;
+  font-family:'Noto Serif Telugu',serif;
+  color:var(--maroon);
+  font-size:0.85rem;
+  margin-top:0.8rem;
+  letter-spacing:0.05em;
+}
+.preservation-badge {
+  position:absolute; top:10px; right:10px;
+  background:var(--maroon); color:var(--gold);
+  font-size:0.55rem; padding:0.2rem 0.4rem;
+  letter-spacing:0.1em; text-transform:uppercase;
+}
+
+/* ─── SECTION 2: FAMILY TREE ─── */
+#section-tree {
+  padding:5rem 2rem;
+  background: #1a0a0a;
+  color:var(--beige);
+  position:relative;
+  overflow:hidden;
+}
+#section-tree .section-title { color:var(--gold); }
+#section-tree .section-title-te { color:var(--beige-dark); }
+
+.tree-container {
+  max-width:1000px;
+  margin:2rem auto;
+  position:relative;
+}
+.tree-quote {
+  text-align:center;
+  font-family:'Noto Serif Telugu',serif;
+  color:var(--gold-light);
+  font-size:1.1rem;
+  line-height:2;
+  margin-bottom:2.5rem;
+  font-style:italic;
+}
+
+/* Generational rows */
+.gen-row {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:1rem;
+  margin:1rem 0;
+  position:relative;
+}
+.gen-label {
+  text-align:center;
+  font-size:0.7rem;
+  text-transform:uppercase;
+  letter-spacing:0.15em;
+  color:var(--gold);
+  margin-bottom:0.3rem;
+}
+.family-card {
+  background: rgba(212,175,55,0.08);
+  border:1px solid rgba(212,175,55,0.35);
+  border-radius:3px;
+  padding:0.7rem 1.2rem;
+  text-align:center;
+  min-width:160px;
+  position:relative;
+}
+.family-card .card-name {
+  font-family:'Noto Serif Telugu',serif;
+  font-size:0.85rem;
+  color:var(--beige);
+  line-height:1.6;
+}
+.family-card .card-place {
+  font-size:0.7rem;
+  color:var(--gold);
+  margin-top:0.2rem;
+}
+.family-card.trunk {
+  background: rgba(122,31,31,0.5);
+  border-color:var(--gold);
+  border-width:2px;
+  padding:1.2rem 2rem;
+}
+.family-card.trunk .card-name {
+  font-size:1.1rem;
+  color:#fff;
+}
+.tree-connector {
+  width:2px; height:30px;
+  background:linear-gradient(180deg, var(--gold), transparent);
+  margin:0 auto;
+}
+.tree-connector-up {
+  background:linear-gradient(0deg, var(--gold), transparent);
+}
+.heart-divider {
+  text-align:center;
+  color:#e05;
+  font-size:1.2rem;
+  margin:0.3rem 0;
+}
+
+/* ─── SECTION 3: SACRED UNION ─── */
+#section-union {
+  padding:5rem 2rem;
+  background: linear-gradient(180deg, #f9f0d8, var(--beige));
+}
+.ceremony-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:1.5rem;
+  max-width:900px;
+  margin:2rem auto;
+}
+.ceremony-card {
+  text-align:center;
+  padding:1.5rem 1rem;
+  border:1px solid var(--gold);
+  background:rgba(212,175,55,0.06);
+}
+.ceremony-card .ceremony-icon { font-size:2.2rem; margin-bottom:0.5rem; }
+.ceremony-card .ceremony-name {
+  font-family:'Noto Serif Telugu',serif;
+  color:var(--maroon);
+  font-size:0.95rem;
+  font-weight:600;
+}
+.ceremony-card .ceremony-en {
+  font-size:0.8rem;
+  color:var(--brown-light);
+  margin-top:0.2rem;
+  font-style:italic;
+}
+
+.union-story {
+  max-width:700px; margin:2rem auto;
+  text-align:center;
+  font-size:1.15rem;
+  line-height:2;
+  color:var(--brown);
+}
+.union-date-badge {
+  display:inline-block;
+  background:var(--maroon);
+  color:var(--gold);
+  font-size:1.3rem;
+  padding:0.6rem 2rem;
+  border:1px solid var(--gold);
+  letter-spacing:0.1em;
+  margin:1rem 0;
+}
+
+/* ─── SECTION 4: PHOTO GALLERY ─── */
+#section-gallery {
+  padding:5rem 2rem;
+  background:#1a0a0a;
+}
+#section-gallery .section-title { color:var(--gold); }
+#section-gallery .section-title-te { color:var(--beige-dark); }
+
+.gallery-filters {
+  display:flex; flex-wrap:wrap; gap:0.6rem;
+  justify-content:center;
+  margin-bottom:2rem;
+}
+.filter-btn {
+  padding:0.4rem 1rem;
+  background:transparent;
+  border:1px solid var(--gold);
+  color:var(--gold);
+  font-family:'Cormorant Garamond',serif;
+  font-size:0.85rem;
+  cursor:pointer;
+  transition:all 0.2s;
+  letter-spacing:0.05em;
+}
+.filter-btn:hover, .filter-btn.active {
+  background:var(--gold);
+  color:#1a0a0a;
+}
+
+.photo-grid {
+  columns:4 220px;
+  column-gap:1rem;
+  max-width:1200px;
+  margin:0 auto;
+}
+.photo-item {
+  break-inside:avoid;
+  margin-bottom:1rem;
+  overflow:hidden;
+  border:2px solid rgba(212,175,55,0.3);
+  cursor:pointer;
+  position:relative;
+  transition:border-color 0.3s;
+}
+.photo-item:hover { border-color:var(--gold); }
+.photo-item img {
+  width:100%; display:block;
+  filter:sepia(10%);
+  transition:filter 0.4s, transform 0.4s;
+}
+.photo-item:hover img {
+  filter:sepia(0%);
+  transform:scale(1.04);
+}
+.photo-overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(transparent 50%, rgba(26,8,8,0.8));
+  opacity:0; transition:opacity 0.3s;
+  display:flex; align-items:flex-end; padding:0.6rem;
+}
+.photo-item:hover .photo-overlay { opacity:1; }
+.photo-caption {
+  color:var(--beige); font-size:0.75rem;
+}
+
+/* ─── LIGHTBOX ─── */
+#lightbox {
+  position:fixed; inset:0; z-index:5000;
+  background:rgba(0,0,0,0.93);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+}
+#lightbox.open { display:flex; }
+#lightbox img {
+  max-width:90vw;
+  max-height:80vh;
+  border:2px solid var(--gold);
+  object-fit:contain;
+}
+#lightbox-close {
+  position:absolute; top:1.5rem; right:2rem;
+  color:var(--gold); font-size:2rem; cursor:pointer; background:none; border:none;
+}
+#lightbox-nav {
+  display:flex; gap:3rem; margin-top:1rem;
+}
+#lightbox-nav button {
+  background:var(--maroon); color:var(--gold);
+  border:1px solid var(--gold);
+  padding:0.5rem 1.5rem;
+  cursor:pointer; font-size:1rem;
+  transition:background 0.2s;
+}
+#lightbox-nav button:hover { background:var(--gold); color:var(--maroon); }
+
+/* ─── SECTION 5: TIMELINE ─── */
+#section-timeline {
+  padding:5rem 2rem;
+  background: linear-gradient(180deg, var(--beige), #f0ddb0);
+  position:relative;
+}
+.timeline-track {
+  max-width:900px; margin:0 auto;
+  position:relative;
+}
+.timeline-track::before {
+  content:'';
+  position:absolute; left:50%; top:0; bottom:0;
+  width:2px;
+  background:linear-gradient(180deg, var(--gold), var(--maroon), var(--gold));
+  transform:translateX(-50%);
+}
+.timeline-item {
+  display:flex;
+  align-items:flex-start;
+  margin-bottom:3rem;
+  position:relative;
+  opacity:0;
+  transition:opacity 0.6s, transform 0.6s;
+}
+.timeline-item.visible { opacity:1; transform:none !important; }
+.timeline-item:nth-child(odd) {
+  flex-direction:row;
+  transform:translateX(-30px);
+}
+.timeline-item:nth-child(even) {
+  flex-direction:row-reverse;
+  transform:translateX(30px);
+}
+.timeline-content {
+  width:42%;
+  padding:1.2rem 1.5rem;
+  background:var(--cream);
+  border:1px solid var(--gold);
+  box-shadow:0 4px 20px rgba(0,0,0,0.1);
+  position:relative;
+}
+.timeline-item:nth-child(odd) .timeline-content { margin-right:8%; }
+.timeline-item:nth-child(even) .timeline-content { margin-left:8%; }
+.timeline-year {
+  display:block;
+  font-size:1.5rem;
+  font-weight:700;
+  color:var(--maroon);
+  font-variant-numeric:tabular-nums;
+}
+.timeline-title {
+  font-family:'Noto Serif Telugu',serif;
+  color:var(--gold);
+  font-size:1rem;
+  margin:0.3rem 0;
+}
+.timeline-desc {
+  font-size:0.9rem;
+  color:var(--brown);
+  line-height:1.8;
+  margin-top:0.3rem;
+}
+.timeline-dot {
+  position:absolute; left:50%; top:1.2rem;
+  width:14px; height:14px;
+  background:var(--gold);
+  border:2px solid var(--maroon);
+  border-radius:50%;
+  transform:translateX(-50%);
+}
+.timeline-photo {
+  width:100%; margin-top:0.7rem;
+  border:1px solid var(--gold);
+  object-fit:cover;
+  max-height:150px;
+}
+
+/* ─── SECTION 6: POEM / MANUSCRIPT ─── */
+#section-poem {
+  padding:5rem 2rem;
+  background: #1a0c04;
+  position:relative;
+  overflow:hidden;
+}
+#section-poem::before {
+  content:'';
+  position:absolute; inset:0;
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 28px,
+    rgba(212,175,55,0.04) 28px,
+    rgba(212,175,55,0.04) 29px
+  );
+}
+.manuscript-frame {
+  max-width:750px;
+  margin:0 auto;
+  background:linear-gradient(135deg, #2a1800 0%, #1a0c04 50%, #2a1800 100%);
+  border:2px solid var(--gold);
+  padding:3rem 2.5rem;
+  position:relative;
+  box-shadow:0 0 60px rgba(212,175,55,0.15), inset 0 0 80px rgba(0,0,0,0.5);
+}
+.manuscript-frame::before,
+.manuscript-frame::after {
+  content:'✦';
+  position:absolute;
+  color:var(--gold);
+  font-size:1.5rem;
+}
+.manuscript-frame::before { top:0.5rem; left:0.7rem; }
+.manuscript-frame::after  { bottom:0.5rem; right:0.7rem; }
+
+.lamp-glow {
+  text-align:center;
+  font-size:3rem;
+  animation:glowLamp 2s ease-in-out infinite alternate;
+  margin-bottom:1rem;
+}
+
+.poem-title {
+  text-align:center;
+  font-family:'Noto Serif Telugu',serif;
+  color:var(--gold);
+  font-size:1.6rem;
+  margin-bottom:2rem;
+  text-shadow:0 0 20px rgba(212,175,55,0.5);
+}
+.poem-body {
+  font-family:'Noto Serif Telugu',serif;
+  color: #e8d5a8;
+  font-size:1rem;
+  line-height:2.2;
+  text-align:center;
+  white-space:pre-line;
+}
+.poem-body .poem-section-name {
+  color:var(--gold);
+  font-weight:600;
+}
+.poem-closing {
+  text-align:center;
+  margin-top:1.5rem;
+  font-family:'Noto Serif Telugu',serif;
+  color:var(--gold);
+  font-size:1.1rem;
+  border-top:1px solid rgba(212,175,55,0.3);
+  padding-top:1rem;
+}
+
+/* ─── SECTION 7: SCRAPBOOK ─── */
+#section-scrapbook {
+  padding:5rem 2rem;
+  background:linear-gradient(180deg, #f5e8c0, var(--beige));
+}
+.scrapbook-container {
+  max-width:900px;
+  margin:0 auto;
+}
+.scrapbook-pages {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  min-height:500px;
+  box-shadow:0 20px 60px rgba(0,0,0,0.4);
+  border:2px solid var(--gold);
+  overflow:hidden;
+}
+.scrapbook-page {
+  background: linear-gradient(135deg, #fdf6e3 0%, #f5e8c8 100%);
+  padding:2rem;
+  position:relative;
+  min-height:500px;
+  border-right:3px solid rgba(122,31,31,0.2);
+}
+.scrapbook-page::before {
+  content:'';
+  position:absolute; top:0; left:0; right:0;
+  height:3px;
+  background:linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+.scrapbook-photo {
+  width:100%;
+  object-fit:cover;
+  border:3px solid var(--cream);
+  box-shadow:3px 3px 0 var(--brown-light);
+  max-height:220px;
+  transform:rotate(-1deg);
+  transition:transform 0.3s;
+}
+.scrapbook-photo:hover { transform:rotate(0deg) scale(1.02); }
+.scrapbook-note {
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  color:var(--brown);
+  font-size:0.95rem;
+  line-height:1.8;
+  margin-top:0.8rem;
+  padding:0.5rem;
+  border-left:2px solid var(--gold);
+}
+.scrapbook-nav {
+  display:flex; justify-content:center; gap:1rem; margin-top:1.5rem;
+}
+.scrapbook-nav button {
+  background:var(--maroon);
+  color:var(--gold);
+  border:1px solid var(--gold);
+  padding:0.5rem 2rem;
+  cursor:pointer;
+  font-family:'Cormorant Garamond',serif;
+  font-size:1rem;
+  transition:all 0.2s;
+}
+.scrapbook-nav button:hover { background:var(--gold); color:var(--maroon); }
+.page-indicator {
+  text-align:center;
+  color:var(--brown-light);
+  font-size:0.85rem;
+  margin-top:0.8rem;
+  letter-spacing:0.1em;
+}
+
+/* ─── SECTION 8: THEN & NOW ─── */
+#section-then-now {
+  padding:5rem 2rem;
+  background:#1a0a0a;
+  color:var(--beige);
+}
+#section-then-now .section-title { color:var(--gold); }
+.comparison-container {
+  max-width:900px;
+  margin:2rem auto;
+  display:grid;
+  grid-template-columns:1fr auto 1fr;
+  gap:2rem;
+  align-items:center;
+}
+.comparison-card {
+  text-align:center;
+}
+.comparison-label {
+  font-size:1.2rem;
+  color:var(--gold);
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  margin-bottom:1rem;
+}
+.comparison-photo {
+  width:100%;
+  max-width:320px;
+  border:3px solid var(--gold);
+  box-shadow:0 0 30px rgba(212,175,55,0.2);
+  object-fit:cover;
+}
+.comparison-middle {
+  text-align:center;
+}
+.years-display {
+  font-size:4rem;
+  font-weight:700;
+  color:var(--gold);
+  line-height:1;
+}
+.years-label {
+  font-family:'Noto Serif Telugu',serif;
+  color:var(--beige);
+  font-size:0.9rem;
+  margin-top:0.3rem;
+}
+.stats-list {
+  list-style:none;
+  margin-top:1.5rem;
+}
+.stats-list li {
+  padding:0.4rem 0;
+  border-bottom:1px solid rgba(212,175,55,0.2);
+  font-size:0.85rem;
+  color:var(--beige-dark);
+}
+.stats-list li span {
+  color:var(--gold);
+  font-size:1.1rem;
+  font-weight:600;
+}
+
+/* ─── FINAL LEGACY SECTION ─── */
+#section-legacy {
+  padding:5rem 2rem 4rem;
+  background: radial-gradient(ellipse at center, #2a0a0a 0%, #1a0505 100%);
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+.legacy-photo {
+  width:100%;
+  max-width:800px;
+  border:3px solid var(--gold);
+  box-shadow:0 0 60px rgba(212,175,55,0.3);
+  object-fit:cover;
+  margin:0 auto 2rem;
+  display:block;
+}
+.legacy-sri {
+  font-family:'Noto Serif Telugu',serif;
+  color:var(--gold);
+  font-size:2rem;
+  text-shadow:0 0 30px rgba(212,175,55,0.6);
+  margin-bottom:1rem;
+}
+.legacy-telugu {
+  font-family:'Noto Serif Telugu',serif;
+  color:var(--beige);
+  font-size:1.2rem;
+  line-height:2.2;
+  margin-bottom:2rem;
+}
+.legacy-names {
+  color:#fff;
+  font-size:2rem;
+  font-weight:600;
+  margin-bottom:0.5rem;
+}
+.legacy-dates {
+  color:var(--gold);
+  font-size:1rem;
+  letter-spacing:0.15em;
+  margin-bottom:3rem;
+}
+.legacy-message {
+  font-family:'Noto Serif Telugu',serif;
+  color:var(--gold-light);
+  font-size:1.1rem;
+  line-height:2.2;
+  max-width:600px;
+  margin:0 auto;
+  padding:2rem;
+  border:1px solid rgba(212,175,55,0.3);
+}
+.deepam-final {
+  font-size:4rem;
+  margin-top:2rem;
+  animation:glowLamp 2s ease-in-out infinite alternate;
+}
+
+/* flower petals for legacy */
+.legacy-petal {
+  position:absolute;
+  pointer-events:none;
+  font-size:1.2rem;
+  animation:petalFall linear infinite;
+  opacity:0;
+}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:768px) {
+  .timeline-track::before { left:20px; }
+  .timeline-item { flex-direction:column !important; padding-left:40px; transform:none !important; }
+  .timeline-content { width:100%; margin:0 !important; }
+  .timeline-dot { left:20px; }
+  .comparison-container { grid-template-columns:1fr; }
+  .comparison-middle { order:-1; }
+  .scrapbook-pages { grid-template-columns:1fr; }
+  .scrapbook-page:last-child { display:none; }
+  .museum-frame-grid { grid-template-columns:1fr; }
+  .photo-grid { columns:2 150px; }
+  .nav-links { display:none; }
+}
+
+@media(max-width:480px) {
+  .intro-names { font-size:1.3rem; }
+  .intro-telugu { font-size:1rem; }
+  .section-title { font-size:1.5rem; }
+  .years-display { font-size:3rem; }
+  .comparison-photo { max-width:100%; }
+}
+
+/* ─── SCROLL ANIMATIONS ─── */
+.reveal {
+  opacity:0;
+  transform:translateY(30px);
+  transition:opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal.visible {
+  opacity:1;
+  transform:none;
+}
+.deepam,
+.intro-sri,
+.intro-telugu,
+.intro-names,
+.intro-date,
+.intro-btn {
+  position: relative;
+  z-index: 2;
+}
+.heritage-btn {
+  display: inline-block;
+  padding: 0.9rem 2rem;
+  background: var(--maroon);
+  color: var(--gold);
+  border: 2px solid var(--gold);
+  text-decoration: none;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+}
+
+.heritage-btn:hover {
+  background: var(--gold);
+  color: var(--maroon);
+  transform: translateY(-2px);
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- INTRO OVERLAY                                  -->
+<!-- ══════════════════════════════════════════════ -->
+<div id="intro-overlay">
+  <!-- Petals generated by JS -->
+  <img
+    src="photos/photo_1.jpeg"
+    alt="Wedding Portrait"
+    class="intro-photo intro-photo-left"
+  >
+
+  <img
+    src="photos/photo_2.jpeg"
+    alt="Family Portrait"
+    class="intro-photo intro-photo-right"
+  >
+
+  <div class="deepam">🪔</div>
+  <div class="intro-sri">శ్రీరస్తు</div>
+  <div class="intro-telugu">
+"1963లో కట్టిన మూడు ముళ్లు...<br>
+నేటికీ మూడు తరాల హృదయాలను కలుపుచున్నవి"
+  </div>
+  <div class="intro-names">
+    Sri Venkatasubbarao Garu<br>
+    <span class="heart">❤️</span><br>
+    Smt. Durgamma Garu
+  </div>
+  <div class="intro-date">10 June 1963 &nbsp;·&nbsp; 63 Years of Togetherness</div>
+  <button class="intro-btn" onclick="enterSite()">Enter Our Journey ✦</button>
+</div>
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- NAV                                            -->
+<!-- ══════════════════════════════════════════════ -->
+<nav id="main-nav">
+  <div class="nav-brand">శ్రీ వెంకటసుబ్బారావు ❤️ దుర్గమ్మ · 1963–2026</div>
+  <ul class="nav-links">
+    <li><a href="#section-invitation">Invitation</a></li>
+    <li><a href="#section-tree">Family Tree</a></li>
+    <li><a href="#section-union">Sacred Union</a></li>
+    <li><a href="#section-gallery">Gallery</a></li>
+    <li><a href="#section-timeline">Timeline</a></li>
+    <li><a href="#section-poem">Poem</a></li>
+    <li><a href="#section-legacy">Legacy</a></li>
+  </ul>
+</nav>
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- MUSIC PLAYER                                   -->
+<!-- ══════════════════════════════════════════════ -->
+<div id="music-player">
+  <span class="track-name" id="track-name">Loading…</span>
+  <button class="music-btn" onclick="prevTrack()" title="Previous">⏮</button>
+  <button class="music-btn" id="play-btn" onclick="togglePlay()" title="Play/Pause">▶</button>
+  <button class="music-btn" onclick="nextTrack()" title="Next">⏭</button>
+  <button class="music-btn" onclick="toggleMute()" id="mute-btn" title="Mute">🔊</button>
+  <input type="range" id="volume-slider" min="0" max="1" step="0.05" value="0.4" oninput="setVolume(this.value)">
+  <audio id="bg-audio" preload="none"></audio>
+</div>
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- SECTION 1: SACRED INVITATION                  -->
+<!-- ══════════════════════════════════════════════ -->
+<section id="section-invitation">
+  <div class="section-ornament">✦ ✦ ✦</div>
+  <h2 class="section-title">The Sacred Invitation</h2>
+  <p class="section-title-te">పవిత్ర వివాహ పత్రిక</p>
+  <p class="invitation-caption reveal">
+    "From this sacred invitation began a journey that would inspire generations."
+  </p>
+  <div class="museum-frame-grid reveal">
+    <div class="museum-frame" onclick="openLightboxSingle('photos/photo_001.jpg','Wedding Photograph – 1963')">
+      <div class="preservation-badge">Preserved · 1963</div>
+      <img src="photos/photo_001.jpg" alt="Wedding Photograph 1963" loading="lazy">
+      <div class="frame-label">వివాహ చిత్రం · Wedding Photograph</div>
+    </div>
+    <div class="museum-frame" onclick="openLightboxSingle('photos/photo_002.jpg','Family Heritage')">
+      <div class="preservation-badge">Heritage · Archive</div>
+      <img src="photos/photo_002.jpg" alt="Heritage Document" loading="lazy">
+      <div class="frame-label">పారంపరిక చిత్రం · Heritage Photograph</div>
+    </div>
+    <div class="museum-frame" onclick="openLightboxSingle('photos/photo_003.jpg','Sacred Memory')">
+      <div class="preservation-badge">Sacred · Memory</div>
+      <img src="photos/photo_003.jpg" alt="Sacred Memory" loading="lazy">
+      <div class="frame-label">పవిత్ర స్మృతి · Sacred Memory</div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- SECTION 2: ANCESTRAL BLESSINGS / FAMILY TREE  -->
+<!-- ══════════════════════════════════════════════ -->
+<section id="section-tree">
+  <div class="section-ornament" style="color:var(--gold)">🌳 🌳 🌳</div>
+  <h2 class="section-title">Ancestral Blessings</h2>
+  <p class="section-title-te">పూర్వీకుల ఆశీర్వాదం</p>
+
+  <div class="tree-container reveal">
+    <div class="tree-quote">
+      "వేర్లు కనిపించవు...<br>కానీ వృక్షాన్ని నిలబెడతాయి."
+    </div>
+
+    <!-- ROOTS: Grandfather's Side Paternal Grandparents -->
+    <div class="gen-label">పితామహులు · Paternal Great-Grandparents</div>
+    <div class="gen-row">
+      <div class="family-card">
+        <div class="card-name">శ్రీ యోగ్గయ్య గారు<br>❤️ శ్రీమతి చిన్నమ్మ గారు</div>
+        <div class="card-place">Darisi</div>
+      </div>
+      <div class="family-card">
+        <div class="card-name">శ్రీ నాగప్పరావు గారు<br>❤️ శ్రీమతి సావిత్రమ్మ గారు</div>
+        <div class="card-place">Udipi</div>
+      </div>
+      <div class="family-card">
+        <div class="card-name">శ్రీ వెంకట సుబ్బయ్య గారు</div>
+        <div class="card-place"></div>
+      </div>
+      <div class="family-card">
+        <div class="card-name">శ్రీ రామబ్రహ్మం గారు<br>❤️ శ్రీమతి రంగనాయకమ్మ గారు</div>
+        <div class="card-place"></div>
+      </div>
+      <div class="family-card">
+        <div class="card-name">శ్రీ గోపాలరావు గారు<br>❤️ శ్రీమతి నర్సమ్మ గారు</div>
+        <div class="card-place"></div>
+      </div>
+    </div>
+
+    <div class="tree-connector tree-connector-up"></div>
+
+    <!-- PARENTS GENERATION -->
+    <div class="gen-label">తల్లిదండ్రులు · Parents</div>
+    <div class="gen-row">
+      <div class="family-card">
+        <div class="card-name">శ్రీ లక్ష్మీనారాయణ గారు<br>❤️ శ్రీమతి రాధమ్మ గారు</div>
+        <div class="card-place">Udipi</div>
+      </div>
+      <div class="family-card">
+        <div class="card-name">శ్రీ శేషగిరిరావు గారు<br>❤️ శ్రీమతి అవ్వటపల్లి సీతా మహాలక్ష్మి గారు</div>
+        <div class="card-place">Nibhanupudi</div>
+      </div>
+    </div>
+
+    <div class="tree-connector tree-connector-up"></div>
+
+    <!-- TRUNK: THE COUPLE -->
+    <div class="gen-label" style="color:var(--gold-light)">✦ &nbsp;దంపతులు · The Blessed Couple&nbsp; ✦</div>
+    <div class="gen-row">
+      <div class="family-card trunk">
+        <div class="card-name">
+          శ్రీ వెంకటసుబ్బారావు గారు<br>
+          <span style="color:#e05;font-size:1.3rem">❤️</span><br>
+          శ్రీమతి దుర్గమ్మ గారు
+        </div>
+        <div class="card-place" style="color:var(--gold-light);margin-top:0.5rem">10 June 1963 · 63 Years Together</div>
+      </div>
+    </div>
+
+    <div class="tree-connector" style="background:linear-gradient(180deg,var(--gold),transparent)"></div>
+
+    <!-- BRANCHES -->
+    <div class="gen-label">సంతానం · Children &amp; Grandchildren</div>
+    <div class="gen-row">
+      <div class="family-card" style="background:rgba(53,94,59,0.15);border-color:rgba(53,94,59,0.5)">
+        <div class="card-name" style="color:var(--beige-dark)">🌿 సంతానం</div>
+        <div class="card-place" style="color:var(--green)">Children</div>
+      </div>
+      <div class="family-card" style="background:rgba(53,94,59,0.1);border-color:rgba(53,94,59,0.4)">
+        <div class="card-name" style="color:var(--beige-dark)">🌿 మనుమలు</div>
+        <div class="card-place" style="color:var(--green)">Grandchildren</div>
+      </div>
+      <div class="family-card" style="background:rgba(53,94,59,0.08);border-color:rgba(53,94,59,0.3)">
+        <div class="card-name" style="color:var(--beige-dark)">🌿 వంశవృక్షం</div>
+        <div class="card-place" style="color:var(--green)">The Family Tree Lives On</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- SECTION 3: THE SACRED UNION                   -->
+<!-- ══════════════════════════════════════════════ -->
+<section id="section-union">
+  <div class="section-ornament">🪷 🪷 🪷</div>
+  <h2 class="section-title">The Sacred Union</h2>
+  <p class="section-title-te">పవిత్ర వివాహం</p>
+
+  <div class="union-story reveal">
+    <div class="union-date-badge">10 June 1963 — జ్యేష్ఠ మాసం</div>
+    <p style="margin:1.5rem 0">
+      On this auspicious day in the month of Jyeshtha, 1963, two noble families
+      were united under the sacred mandap. Sri Venkatasubbarao Garu and
+      Smt. Durgamma Garu began their journey of sixty-four years — a union blessed
+      by the ancestors of Udipi, Darisi, and Nibhanupudi.
+    </p>
+    <p style="font-family:'Noto Serif Telugu',serif;color:var(--maroon);font-size:1.1rem">
+      "ధర్మేచ అర్థేచ కామేచ నాతిచరామి"
+    </p>
+    <p style="font-size:0.85rem;color:var(--brown-light);margin-top:0.5rem">
+      — The eternal vow of the Saptapadi
+    </p>
+  </div>
+
+  <div class="ceremony-grid reveal">
+    <div class="ceremony-card">
+      <div class="ceremony-icon">🌅</div>
+      <div class="ceremony-name">ముహూర్తం</div>
+      <div class="ceremony-en">The Auspicious Moment</div>
+    </div>
+    <div class="ceremony-card">
+      <div class="ceremony-icon">💛</div>
+      <div class="ceremony-name">మంగళసూత్ర ధారణ</div>
+      <div class="ceremony-en">The Sacred Tying</div>
+    </div>
+    <div class="ceremony-card">
+      <div class="ceremony-icon">🔥</div>
+      <div class="ceremony-name">సప్తపది</div>
+      <div class="ceremony-en">Seven Sacred Steps</div>
+    </div>
+    <div class="ceremony-card">
+      <div class="ceremony-icon">🏠</div>
+      <div class="ceremony-name">గృహప్రవేశం</div>
+      <div class="ceremony-en">Entering the New Home</div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- SECTION 4: PHOTO HERITAGE GALLERY             -->
+<!-- ══════════════════════════════════════════════ -->
+<section id="section-gallery">
+  <div class="section-ornament" style="color:var(--gold)">📷 📷 📷</div>
+  <h2 class="section-title">Photo Heritage Gallery</h2>
+  <p class="section-title-te">పారంపరిక ఛాయాచిత్ర సంగ్రహం</p>
+
+  <div class="gallery-filters reveal">
+    <button class="filter-btn active" onclick="filterGallery('all',this)">All — అన్నీ</button>
+    <button class="filter-btn" onclick="filterGallery('early',this)">Early Years</button>
+    <button class="filter-btn" onclick="filterGallery('family',this)">Family</button>
+    <button class="filter-btn" onclick="filterGallery('celebrations',this)">Celebrations</button>
+    <button class="filter-btn" onclick="filterGallery('recent',this)">Recent</button>
+  </div>
+
+  <div class="photo-grid reveal" id="photo-grid">
+    <!-- populated by JS -->
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox">
+  <button id="lightbox-close" onclick="closeLightbox()">✕</button>
+  <img id="lightbox-img" src="" alt="">
+  <div style="color:var(--beige);font-size:0.9rem;margin-top:0.7rem;font-style:italic" id="lightbox-caption"></div>
+  <div id="lightbox-nav">
+    <button onclick="lightboxNav(-1)">◀ Prev</button>
+    <button onclick="lightboxNav(1)">Next ▶</button>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- SECTION 5: 63 YEARS TIMELINE                  -->
+<!-- ══════════════════════════════════════════════ -->
+<section id="section-timeline">
+  <div class="section-ornament">⏳ ⏳ ⏳</div>
+  <h2 class="section-title">63 Years of Togetherness</h2>
+  <p class="section-title-te">అరవై నాలుగు సంవత్సరాల సహజీవనం</p>
+
+  <div class="timeline-track" id="timeline-track">
+    <!-- populated by JS -->
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- SECTION 6: POETIC TRIBUTE — MANUSCRIPT        -->
+<!-- ══════════════════════════════════════════════ -->
+<section id="section-poem">
+  <div class="section-ornament" style="color:var(--gold)">📜 📜 📜</div>
+  <h2 class="section-title" style="color:var(--gold)">Poetic Tribute</h2>
+  <p class="section-title-te" style="color:var(--beige-dark)">కావ్య నివాళి</p>
+
+  <div class="manuscript-frame reveal">
+    <div class="lamp-glow">🪔</div>
+    <div class="poem-title">శ్రీరస్తు</div>
+    <div class="poem-body">
+<span class="poem-section-name">పూర్వీకుల పుణ్యస్మృతులతో
+వారి ఆశీస్సుల సౌరభములతో</span>
+
+శ్రీ యోగయ్య గారు – శ్రీమతి చిన్నమ్మ గారు
+శ్రీ నాగప్పరావు గారు – శ్రీమతి సావిత్రమ్మ గారు
+శ్రీ లక్ష్మీనారాయణ గారు – శ్రీమతి రాధమ్మ గారు
+శ్రీ గోపాలరావు గారు – శ్రీమతి నర్సమ్మ గారు
+శ్రీ వెంకట సుబ్బయ్య గారు
+శ్రీ రామబ్రహ్మం గారు – శ్రీమతి రంగనాయకమ్మ గారు
+శ్రీ శేషగిరిరావు గారు – శ్రీమతి అవ్వటపల్లి సీతా మహాలక్ష్మి గారు
+
+వారి కరుణాకటాక్షములు నిత్యము నిలిచియుండగా
+
+అరవై నాలుగు సంవత్సరముల క్రితం
+జ్యేష్ఠ మాస శుభవేళలో
+శ్రీ వెంకటసుబ్బారావు గారును
+శ్రీమతి దుర్గమ్మ గారిని
+వివాహ బంధమనే మంగళసూత్రముతో
+ధర్మపథమున నడిపించిన కాలదేవత
+
+నేడు తిరిగి చిరునవ్వుతో నిలిచి
+వారి దాంపత్య గాథను
+తరతరాలకు ఆదర్శముగా చూపుచున్నది.
+
+కాలము ఋతువులను మార్చినది,
+సంవత్సరములు దశాబ్దములైనవి,
+కాని
+
+ఆప్యాయత మారలేదు,
+అనురాగము తగ్గలేదు,
+పరస్పర గౌరవము చెదరలేదు.
+
+ఒక ఇంటిని కుటుంబముగా,
+ఒక కుటుంబమును వంశవృక్షముగా,
+ఒక వంశవృక్షమును ప్రేమకు ప్రతీకగా
+
+వికసింపజేసిన
+ఈ పుణ్యదంపతులకు
+సంతానము, మనుమలు,
+బంధుమిత్రులమందరము
+
+సహస్ర ప్రణామములు సమర్పించుచు
+వారి ఆయురారోగ్య ఐశ్వర్యములు
+ఇంకా చిరకాలము వర్ధిల్లవలెనని
+శ్రీ వేంకటేశ్వర స్వామివారిని ప్రార్థించుచున్నాము.
+    </div>
+    <div class="poem-closing">॥ శుభమస్తు ॥</div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- SECTION 7: MEMORY SCRAPBOOK                   -->
+<!-- ══════════════════════════════════════════════ -->
+<section id="section-scrapbook">
+  <div class="section-ornament">📖 📖 📖</div>
+  <h2 class="section-title">Memory Scrapbook</h2>
+  <p class="section-title-te">జ్ఞాపక ఆల్బం</p>
+
+  <div class="scrapbook-container">
+    <div class="scrapbook-pages" id="scrapbook-pages">
+      <!-- populated by JS -->
+    </div>
+    <div class="scrapbook-nav">
+      <button onclick="scrapbookPrev()">◀ Previous</button>
+      <button onclick="scrapbookNext()">Next ▶</button>
+    </div>
+    <div class="page-indicator" id="scrapbook-indicator">Page 1 of 8</div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- SECTION 8: THEN & NOW                         -->
+<!-- ══════════════════════════════════════════════ -->
+<section id="section-then-now">
+  <div class="section-ornament" style="color:var(--gold)">✨ ✨ ✨</div>
+  <h2 class="section-title">Then &amp; Now</h2>
+  <p class="section-title-te" style="color:var(--beige-dark)">అప్పుడు మరియు ఇప్పుడు</p>
+
+  <div class="comparison-container reveal">
+    <div class="comparison-card">
+      <div class="comparison-label">1963 — అప్పుడు</div>
+      <img class="comparison-photo" src="photos/then.jpeg" alt="Then - 1963" loading="lazy">
+      <div style="margin-top:0.8rem;color:var(--gold-light);font-style:italic;font-size:0.9rem">
+        The beginning of a beautiful journey
+      </div>
+    </div>
+    <div class="comparison-middle">
+      <div class="years-display">63</div>
+      <div class="years-label">సంవత్సరాలు<br>Years Together</div>
+      <ul class="stats-list">
+        <li><span>63</span> Years</li>
+        <li><span>768</span> Months</li>
+        <li><span>23,376+</span> Days</li>
+        <li><span>3</span> Generations</li>
+        <li>∞ Memories</li>
+      </ul>
+    </div>
+    <div class="comparison-card">
+      <div class="comparison-label">2026 — ఇప్పుడు</div>
+      <img class="comparison-photo" src="photos/photo_005.jpg" alt="Now - 2026" loading="lazy">
+      <div style="margin-top:0.8rem;color:var(--gold-light);font-style:italic;font-size:0.9rem">
+        Still inspiring generations
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+<div style="text-align:center; margin-top:2rem;">
+  <a href="https://youtu.be/bccorhtVDRc?si=hfmBi-Zws_0Mh50B"
+     target="_blank"
+     class="heritage-btn">
+     🪔 Aayush Homam
+  </a>
+</div>
+<div class="section-divider"></div>
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- FINAL LEGACY SECTION                          -->
+<!-- ══════════════════════════════════════════════ -->
+<section id="section-legacy">
+  <!-- petals generated by JS -->
+  <div class="legacy-sri reveal">శ్రీరస్తు</div>
+
+  <div class="legacy-telugu reveal">
+    "1963లో కట్టిన మూడు ముళ్లు...<br>
+    నేటికీ మూడు తరాల హృదయాలను కలుపుచున్నవి"
+  </div>
+
+  <img class="legacy-photo reveal" src="photos/photo_006.jpg" alt="Family Legacy" loading="lazy">
+
+  <div class="legacy-names reveal">
+    Sri Venkatasubbarao Garu<br>
+    ❤️<br>
+    Smt. Durgamma Garu
+  </div>
+  <div class="legacy-dates reveal">10 June 1963 — Present</div>
+
+  <div class="legacy-message reveal">
+    63 సంవత్సరాల ప్రేమకు,<br>
+    త్యాగానికి,<br>
+    కుటుంబ విలువలకు,<br><br>
+    <strong style="color:var(--gold);font-size:1.3rem">సహస్ర వందనములు</strong>
+  </div>
+
+  <div class="deepam-final reveal">🪔</div>
+
+  <div class="reveal" style="margin-top:3rem;color:rgba(212,175,55,0.5);font-size:0.8rem;letter-spacing:0.15em;text-transform:uppercase">
+    ॥ తత్ సత్ ॥ &nbsp;&nbsp; ॥ శుభమస్తు ॥
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- JAVASCRIPT                                    -->
+<!-- ══════════════════════════════════════════════ -->
+<script>
+// ── INTRO PETALS ──
+(function() {
+  const colors = ['#D4AF37','#c0392b','#f39c12','#e67e22','#ff9e80'];
+  const symbols = ['🌸','🌺','🌼','✿','❀','🍀'];
+  for(let i=0;i<18;i++){
+    const el = document.createElement('div');
+    el.className='petal';
+    el.style.left=(Math.random()*100)+'%';
+    el.style.top='-30px';
+    el.style.animationDuration=(3+Math.random()*5)+'s';
+    el.style.animationDelay=(Math.random()*4)+'s';
+    el.style.background=colors[i%colors.length];
+    el.style.transform=`rotate(${Math.random()*360}deg)`;
+    document.getElementById('intro-overlay').appendChild(el);
+  }
+})();
+
+// ── ENTER SITE ──
+function enterSite() {
+  const overlay = document.getElementById('intro-overlay');
+  overlay.style.opacity='0';
+  overlay.style.pointerEvents='none';
+  setTimeout(()=>{ overlay.style.display='none'; },1200);
+  document.getElementById('main-nav').classList.add('visible');
+  startMusic();
+  spawnLegacyPetals();
+}
+
+// ── MUSIC PLAYER ──
+const audio = document.getElementById('bg-audio');
+const tracks = [
+  { src:'audio/track1.mp3', name:'Srirastu Shubhamastu' },
+  { src:'audio/track2.mp3', name:'Nannu Dochukunduvate' },
+  { src:'audio/track3.mp3', name:'Track 3' },
+  { src:'audio/track4.mp3', name:'Track 4' },
+  { src:'audio/track5.mp3', name:'Track 5' },
+];
+let currentTrack = 0;
+const playBtn = document.getElementById('play-btn');
+const trackName = document.getElementById('track-name');
+let isPlaying = false;
+
+function loadTrack(i){
+  currentTrack = (i + tracks.length) % tracks.length;
+  audio.src = tracks[currentTrack].src;
+  trackName.textContent = tracks[currentTrack].name;
+  audio.volume = parseFloat(document.getElementById('volume-slider').value);
+}
+function startMusic(){
+  loadTrack(0);
+  audio.play().then(()=>{ isPlaying=true; playBtn.textContent='⏸'; }).catch(()=>{});
+}
+function togglePlay(){
+  if(isPlaying){ audio.pause(); playBtn.textContent='▶'; isPlaying=false; }
+  else { audio.play(); playBtn.textContent='⏸'; isPlaying=true; }
+}
+function nextTrack(){ loadTrack(currentTrack+1); if(isPlaying) audio.play(); }
+function prevTrack(){ loadTrack(currentTrack-1); if(isPlaying) audio.play(); }
+function setVolume(v){ audio.volume=v; }
+let muted=false;
+function toggleMute(){
+  muted=!muted; audio.muted=muted;
+  document.getElementById('mute-btn').textContent=muted?'🔇':'🔊';
+}
+audio.addEventListener('ended',()=>nextTrack());
+
+// ── PHOTOS ──
+const allPhotos = Array.from({length:63},(_,i)=>`photos/photo_${String(i+1).padStart(3,'0')}.jpg`);
+
+// Assign categories
+const categories = {};
+allPhotos.forEach((p,i)=>{
+  if(i<10) categories[p]='early';
+  else if(i<25) categories[p]='family';
+  else if(i<40) categories[p]='celebrations';
+  else categories[p]='recent';
+});
+
+const photoCaptions = [
+  'Sacred memories preserved through time',
+  'Together through every season',
+  'A love that spans generations',
+  'Family moments, forever cherished',
+  'The bonds that never fade',
+  'Where love finds its home',
+  'Years of grace and togetherness',
+  'In every photograph, a story',
+  'Roots that hold the family strong',
+  'The heritage of a lifetime',
+];
+
+function buildGallery(filter){
+  const grid = document.getElementById('photo-grid');
+  grid.innerHTML='';
+  allPhotos.forEach((src,i)=>{
+    if(filter!=='all' && categories[src]!==filter) return;
+    const div=document.createElement('div');
+    div.className='photo-item';
+    div.dataset.index=i;
+    div.innerHTML=`
+      <img src="${src}" alt="Family Photo ${i+1}" loading="lazy">
+      <div class="photo-overlay">
+        <span class="photo-caption">${photoCaptions[i%photoCaptions.length]}</span>
+      </div>`;
+    div.onclick=()=>openLightbox(i);
+    grid.appendChild(div);
+  });
+}
+buildGallery('all');
+
+function filterGallery(f,btn){
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  buildGallery(f);
+}
+
+// ── LIGHTBOX ──
+let lbIndex=0;
+function openLightbox(i){
+  lbIndex=i;
+  document.getElementById('lightbox').classList.add('open');
+  document.getElementById('lightbox-img').src=allPhotos[i];
+  document.getElementById('lightbox-caption').textContent=photoCaptions[i%photoCaptions.length];
+}
+function openLightboxSingle(src,caption){
+  document.getElementById('lightbox').classList.add('open');
+  document.getElementById('lightbox-img').src=src;
+  document.getElementById('lightbox-caption').textContent=caption||'';
+}
+function closeLightbox(){
+  document.getElementById('lightbox').classList.remove('open');
+}
+function lightboxNav(dir){
+  lbIndex=(lbIndex+dir+allPhotos.length)%allPhotos.length;
+  document.getElementById('lightbox-img').src=allPhotos[lbIndex];
+  document.getElementById('lightbox-caption').textContent=photoCaptions[lbIndex%photoCaptions.length];
+}
+document.getElementById('lightbox').addEventListener('click',function(e){
+  if(e.target===this) closeLightbox();
+});
+
+// ── TIMELINE ──
+const timelineData=[
+  { years:'1963–1973', title:'The Foundation', te:'పునాది సంవత్సరాలు', desc:'Two hearts united under the sacred mandap. A new home, new dreams, new beginnings. The foundation of a family was laid with love and devotion.', photo:7 },
+  { years:'1973–1983', title:'The Growing Family', te:'కుటుంబ వికాసం', desc:'Children arrived, bringing laughter and light into the household. The home grew in both size and love, echoing with the sounds of family.', photo:12 },
+  { years:'1983–1993', title:'Years of Responsibility', te:'బాధ్యత సంవత్సరాలు', desc:'Guiding children through education and life, this decade was marked by sacrifice, hard work, and the quiet strength of partnership.', photo:18 },
+  { years:'1993–2003', title:'A New Generation', te:'కొత్త తరం', desc:'Children established their own paths. The family tree branched wider. Pride filled every milestone as the next generation took its first steps.', photo:24 },
+  { years:'2003–2013', title:'Grandparenthood', te:'తాత నానమ్మ కాలం', desc:'The joy of grandchildren — a reward for decades of love and dedication. Their laughter brought new meaning to every morning.', photo:30 },
+  { years:'2013–2023', title:'The Legacy', te:'వారసత్వం', desc:'A living legacy of values, traditions, and unconditional love. Three generations gathered under one roof of shared memories.', photo:36 },
+  { years:'2023–2026', title:'The Inspiration', te:'స్ఫూర్తి', desc:'63 years of example — showing the world what love, commitment, and family truly mean. Their story continues to inspire.', photo:42 },
+];
+
+const track = document.getElementById('timeline-track');
+timelineData.forEach((item,i)=>{
+  const dot = document.createElement('div');
+  dot.className='timeline-dot';
+  const el = document.createElement('div');
+  el.className='timeline-item';
+  const photoSrc=allPhotos[item.photo] || allPhotos[0];
+  el.innerHTML=`
+    ${dot.outerHTML}
+    <div class="timeline-content">
+      <span class="timeline-year">${item.years}</span>
+      <div class="timeline-title">${item.te}</div>
+      <div class="timeline-desc"><strong>${item.title}</strong> — ${item.desc}</div>
+      <img class="timeline-photo" src="${photoSrc}" alt="${item.title}" loading="lazy">
+    </div>`;
+  track.appendChild(el);
+});
+
+// ── SCRAPBOOK ──
+const scrapbookData=[
+  { p1:0, p2:1, n1:'The first chapter of a lifetime', n2:'Every photograph holds a thousand words' },
+  { p1:2, p2:3, n1:'Memories etched in silver and gold', n2:'Moments that time cannot erase' },
+  { p1:4, p2:5, n1:'Family — the greatest blessing', n2:'Together we are complete' },
+  { p1:6, p2:7, n1:'Love that grows with every year', n2:'63 years of shared laughter' },
+  { p1:8, p2:9, n1:'Roots deep as the Banyan tree', n2:'Branches reaching to the sky' },
+  { p1:10, p2:11, n1:'Every festival celebrated together', n2:'Every sorrow shared and halved' },
+  { p1:12, p2:13, n1:'The children they raised with devotion', n2:'Now carrying the family values forward' },
+  { p1:14, p2:15, n1:'Grandchildren — the crown of life', n2:'The living legacy of their love' },
+];
+let scrapPage=0;
+function renderScrapbook(){
+  const pages=document.getElementById('scrapbook-pages');
+  const d=scrapbookData[scrapPage];
+  pages.innerHTML=`
+    <div class="scrapbook-page">
+      <img class="scrapbook-photo" src="${allPhotos[d.p1]}" alt="Memory" loading="lazy">
+      <div class="scrapbook-note">${d.n1}</div>
+    </div>
+    <div class="scrapbook-page">
+      <img class="scrapbook-photo" src="${allPhotos[d.p2]}" alt="Memory" loading="lazy">
+      <div class="scrapbook-note">${d.n2}</div>
+    </div>`;
+  document.getElementById('scrapbook-indicator').textContent=`Page ${scrapPage+1} of ${scrapbookData.length}`;
+}
+renderScrapbook();
+function scrapbookNext(){ scrapPage=(scrapPage+1)%scrapbookData.length; renderScrapbook(); }
+function scrapbookPrev(){ scrapPage=(scrapPage-1+scrapbookData.length)%scrapbookData.length; renderScrapbook(); }
+
+// ── LEGACY PETALS ──
+function spawnLegacyPetals(){
+  const section=document.getElementById('section-legacy');
+  const petalEmojis=['🌸','🌺','🌼','🌻','🌹','✿'];
+  for(let i=0;i<20;i++){
+    const p=document.createElement('div');
+    p.className='legacy-petal';
+    p.textContent=petalEmojis[Math.floor(Math.random()*petalEmojis.length)];
+    p.style.left=(Math.random()*100)+'%';
+    p.style.top='-40px';
+    p.style.animationDuration=(4+Math.random()*6)+'s';
+    p.style.animationDelay=(Math.random()*8)+'s';
+    section.appendChild(p);
+  }
+}
+spawnLegacyPetals();
+
+// ── INTERSECTION OBSERVER for REVEAL ──
+const observer=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add('visible');
+    }
+  });
+},{threshold:0.1});
+
+document.querySelectorAll('.reveal, .timeline-item').forEach(el=>observer.observe(el));
+
+// NAV show on scroll
+window.addEventListener('scroll',()=>{
+  const nav=document.getElementById('main-nav');
+  if(window.scrollY>100) nav.classList.add('visible');
+  else if(document.getElementById('intro-overlay').style.display==='none') nav.classList.add('visible');
+});
+
+// Keyboard lightbox nav
+document.addEventListener('keydown',e=>{
+  if(document.getElementById('lightbox').classList.contains('open')){
+    if(e.key==='ArrowRight') lightboxNav(1);
+    if(e.key==='ArrowLeft') lightboxNav(-1);
+    if(e.key==='Escape') closeLightbox();
+  }
+});
+</script>
+</body>
+</html>
